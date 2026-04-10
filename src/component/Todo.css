@@ -1,0 +1,13 @@
+.todo-done {
+    opacity: 0.6;
+    background-color: #f0f0f0;
+}
+
+.task-done {
+    text-decoration: line-through;
+    color: #888;
+}
+.todo{
+    padding: 2px;
+    margin-top: 10px;
+}
